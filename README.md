@@ -1,6 +1,6 @@
 # Hi, I'm Arham Rafique 👋
 
-I'm an **Android Developer** passionate about building **modern, scalable, and high-performance mobile applications** using **Kotlin and Jetpack Compose**.
+<img align="center" src="https://developer.android.com/static/images/brand/android-head_flat.png" alt="Arham Rafique" height="14" width="21"/> I'm an **Android Developer** passionate about building **modern, scalable, and high-performance mobile applications** using **Kotlin and Jetpack Compose**.
 
 I enjoy crafting **clean architectures**, intuitive **UI/UX**, and reliable apps that solve real-world problems. I’ve worked on production-level projects including **health reminder apps, crypto tracking apps, and enterprise systems**, and I’m continuously expanding my skills in **AI and data-driven products** 🚀
 
